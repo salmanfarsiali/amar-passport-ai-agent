@@ -1,0 +1,5 @@
+crewai
+requests
+beautifulsoup4
+langchain-openai
+litellm
